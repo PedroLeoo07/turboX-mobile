@@ -42,10 +42,10 @@ export default function Layout() {
       <Tabs.Screen
         name="search"
         options={{
-          title: 'Buscar',
-          headerTitle: 'Buscar Carros',
+          title: 'Blog',
+          headerTitle: 'Blog TurboX',
           tabBarIcon: ({ color, size }) => (
-            <MaterialIcons name="search" size={size} color={color} />
+            <MaterialIcons name="article" size={size} color={color} />
           ),
         }}
       />
