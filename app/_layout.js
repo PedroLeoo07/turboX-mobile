@@ -40,6 +40,26 @@ export default function Layout() {
         }}
       />
       <Tabs.Screen
+        name="carlist"
+        options={{
+          title: 'Garagem',
+          headerTitle: 'Garagem TurboX',
+          tabBarIcon: ({ color, size }) => (
+            <MaterialIcons name="directions-car" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="simulation"
+        options={{
+          title: 'Simulação',
+          headerTitle: 'Simulação de Performance',
+          tabBarIcon: ({ color, size }) => (
+            <MaterialIcons name="settings" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
         name="search"
         options={{
           title: 'Blog',
