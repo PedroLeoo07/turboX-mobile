@@ -5,13 +5,27 @@ export default function Layout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: '#007AFF',
-        tabBarInactiveTintColor: '#8E8E93',
+        tabBarActiveTintColor: '#ff0000',
+        tabBarInactiveTintColor: '#888888',
         headerShown: true,
+        headerStyle: {
+          backgroundColor: '#0a0a0a',
+        },
+        headerTintColor: '#ffffff',
+        headerTitleStyle: {
+          fontWeight: 'bold',
+        },
         tabBarStyle: {
-          backgroundColor: '#fff',
+          backgroundColor: '#0a0a0a',
           borderTopWidth: 1,
-          borderTopColor: '#E5E5EA',
+          borderTopColor: 'rgba(255, 0, 0, 0.3)',
+          paddingBottom: 5,
+          paddingTop: 5,
+          height: 60,
+        },
+        tabBarLabelStyle: {
+          fontSize: 12,
+          fontWeight: '600',
         },
       }}
     >
@@ -19,6 +33,7 @@ export default function Layout() {
         name="index"
         options={{
           title: 'Home',
+          headerTitle: 'TurboX',
           tabBarIcon: ({ color, size }) => (
             <MaterialIcons name="home" size={size} color={color} />
           ),
@@ -28,8 +43,19 @@ export default function Layout() {
         name="search"
         options={{
           title: 'Buscar',
+          headerTitle: 'Buscar Carros',
           tabBarIcon: ({ color, size }) => (
             <MaterialIcons name="search" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="login"
+        options={{
+          title: 'Login',
+          headerTitle: 'Entrar / Cadastrar',
+          tabBarIcon: ({ color, size }) => (
+            <MaterialIcons name="login" size={size} color={color} />
           ),
         }}
       />
@@ -37,6 +63,7 @@ export default function Layout() {
         name="profile"
         options={{
           title: 'Perfil',
+          headerTitle: 'Meu Perfil',
           tabBarIcon: ({ color, size }) => (
             <MaterialIcons name="person" size={size} color={color} />
           ),
